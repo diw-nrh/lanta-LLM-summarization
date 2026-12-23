@@ -114,7 +114,7 @@ lanta-LLM-summarization/
 
 A nationwide AI benchmarking competition focused on evaluating AI system capabilities through standardized tasks and evaluation metrics.
 
-**Achievement:** Top 9 of approximately 200 participating teams nationwide, receiving the AI Engineer Award.
+**Achievement:** Top 11 of approximately 200 participating teams nationwide, receiving the AI Engineer Award.
 
 ---
 
