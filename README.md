@@ -6,7 +6,7 @@ The system processes Thai parliamentary committee meeting minutes, retrieves rel
 
 ## Achievement
 
-**Top 9 Nationwide | AI Engineer Award**
+**Top 11 Nationwide | AI Engineer Award**
 
 AI Thailand Benchmark Programs 2026 — May 2026
 
